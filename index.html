@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVDrive - Penjualan Mobil Listrik</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>⚡ EVDrive</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="katalog.html">Katalog</a></li>
+                <li><a href="#booking" class="btn-primary">Booking Test Drive</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Masa Depan Berkendara Dimulai di Sini</h2>
+            <p>Kendaraan listrik ramah lingkungan dengan teknologi terkini dan harga terjangkau</p>
+            <a href="katalog.html" class="btn-cta">Jelajahi Katalog</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://via.placeholder.com/600x400/1abc9c/ffffff?text=Mobil+Listrik+Modern" alt="Mobil Listrik">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <div class="container">
+            <h2>Mobil Unggulan Kami</h2>
+            <div class="featured-grid" id="featuredProducts">
+                <!-- Diisi oleh JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="container">
+            <h2>Keunggulan Kendaraan Listrik</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Ramah Lingkungan</h3>
+                    <p>Emisi nol, berkontribusi pada udara yang lebih bersih untuk generasi mendatang</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Hemat Biaya Operasional</h3>
+                    <p>Biaya listrik lebih murah dibanding bensin, perawatan lebih sederhana</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Performa Tinggi</h3>
+                    <p>Akselerasi cepat, silent engine, pengalaman berkendara yang mewah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <h2>Booking Test Drive</h2>
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Nomor Telepon *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="model">Pilih Model Mobil *</label>
+                    <select id="model" name="model" required>
+                        <option value="">-- Pilih Model --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Tanggal Test Drive *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <button type="submit" class="btn-cta">Kirim Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 EVDrive - Solusi Kendaraan Listrik. Semua hak cipta dilindungi.</p>
+            <p>Hubungi kami: info@evdrive.id | +62 800 123 456</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
